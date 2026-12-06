@@ -1,21 +1,17 @@
 {
   "name": "FeathBow",
-  "commits": 1389,
-  "prs": 1391,
+  "commits": 1391,
+  "prs": 1392,
   "issues": 837,
-  "reviews": 104,
+  "reviews": 108,
   "contributedTo": 26,
-  "currentStreak": 184,
-  "longestStreak": 184,
-  "contribYear": 6505,
+  "currentStreak": 185,
+  "longestStreak": 185,
+  "contribYear": 6504,
   "week": [
     {
-      "day": "Sun",
-      "count": 3
-    },
-    {
       "day": "Mon",
-      "count": 31
+      "count": 30
     },
     {
       "day": "Tue",
@@ -23,7 +19,7 @@
     },
     {
       "day": "Wed",
-      "count": 8
+      "count": 5
     },
     {
       "day": "Thu",
@@ -35,11 +31,15 @@
     },
     {
       "day": "Sat",
-      "count": 2
+      "count": 8
+    },
+    {
+      "day": "Sun",
+      "count": 7
     }
   ],
-  "weekStart": "Nov 29",
-  "weekEnd": "Dec 5",
+  "weekStart": "Nov 30",
+  "weekEnd": "Dec 6",
   "langs": [
     {
       "name": "Python",
@@ -82,5 +82,5 @@
       "hue": "caramel"
     }
   ],
-  "updatedAt": "2026-12-05T13:20:22.463Z"
+  "updatedAt": "2026-12-06T13:30:04.249Z"
 }
