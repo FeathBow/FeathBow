@@ -1,18 +1,14 @@
 {
   "name": "FeathBow",
-  "commits": 1401,
-  "prs": 1399,
+  "commits": 1404,
+  "prs": 1406,
   "issues": 837,
-  "reviews": 111,
+  "reviews": 119,
   "contributedTo": 26,
-  "currentStreak": 188,
-  "longestStreak": 188,
-  "contribYear": 6538,
+  "currentStreak": 189,
+  "longestStreak": 189,
+  "contribYear": 6566,
   "week": [
-    {
-      "day": "Thu",
-      "count": 12
-    },
     {
       "day": "Fri",
       "count": 7
@@ -27,7 +23,7 @@
     },
     {
       "day": "Mon",
-      "count": 15
+      "count": 14
     },
     {
       "day": "Tue",
@@ -35,30 +31,34 @@
     },
     {
       "day": "Wed",
-      "count": 3
+      "count": 15
+    },
+    {
+      "day": "Thu",
+      "count": 17
     }
   ],
-  "weekStart": "Dec 3",
-  "weekEnd": "Dec 9",
+  "weekStart": "Dec 4",
+  "weekEnd": "Dec 10",
   "langs": [
     {
       "name": "Python",
-      "pct": 74.4,
+      "pct": 75.3,
       "hue": "peach"
     },
     {
       "name": "Shell",
-      "pct": 12.9,
+      "pct": 12.4,
       "hue": "sage"
     },
     {
       "name": "Rust",
-      "pct": 6.3,
+      "pct": 6.1,
       "hue": "rose"
     },
     {
       "name": "Haskell",
-      "pct": 1.7,
+      "pct": 1.6,
       "hue": "gold"
     },
     {
@@ -68,12 +68,12 @@
     },
     {
       "name": "JavaScript",
-      "pct": 1.1,
+      "pct": 1,
       "hue": "plum"
     },
     {
       "name": "C#",
-      "pct": 0.8,
+      "pct": 0.7,
       "hue": "teal"
     },
     {
@@ -82,5 +82,5 @@
       "hue": "caramel"
     }
   ],
-  "updatedAt": "2026-12-09T17:55:18.498Z"
+  "updatedAt": "2026-12-10T19:42:06.535Z"
 }
