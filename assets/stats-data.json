@@ -1,33 +1,17 @@
 {
   "name": "FeathBow",
-  "commits": 1451,
-  "prs": 1438,
-  "issues": 894,
-  "reviews": 122,
+  "commits": 1453,
+  "prs": 1439,
+  "issues": 901,
+  "reviews": 126,
   "contributedTo": 26,
-  "currentStreak": 193,
-  "longestStreak": 193,
-  "contribYear": 6771,
+  "currentStreak": 196,
+  "longestStreak": 196,
+  "contribYear": 6760,
   "week": [
     {
-      "day": "Tue",
-      "count": 28
-    },
-    {
-      "day": "Wed",
-      "count": 15
-    },
-    {
-      "day": "Thu",
-      "count": 44
-    },
-    {
-      "day": "Fri",
-      "count": 34
-    },
-    {
       "day": "Sat",
-      "count": 58
+      "count": 57
     },
     {
       "day": "Sun",
@@ -35,20 +19,36 @@
     },
     {
       "day": "Mon",
-      "count": 62
+      "count": 84
+    },
+    {
+      "day": "Tue",
+      "count": 47
+    },
+    {
+      "day": "Wed",
+      "count": 8
+    },
+    {
+      "day": "Thu",
+      "count": 12
+    },
+    {
+      "day": "Fri",
+      "count": 0
     }
   ],
-  "weekStart": "Dec 8",
-  "weekEnd": "Dec 14",
+  "weekStart": "Dec 12",
+  "weekEnd": "Dec 18",
   "langs": [
     {
       "name": "Python",
-      "pct": 74.9,
+      "pct": 74.6,
       "hue": "peach"
     },
     {
       "name": "Shell",
-      "pct": 12.3,
+      "pct": 12.2,
       "hue": "sage"
     },
     {
@@ -72,15 +72,15 @@
       "hue": "plum"
     },
     {
-      "name": "C#",
-      "pct": 0.7,
+      "name": "TeX",
+      "pct": 0.8,
       "hue": "teal"
     },
     {
-      "name": "C++",
+      "name": "C#",
       "pct": 0.7,
       "hue": "caramel"
     }
   ],
-  "updatedAt": "2026-12-14T20:53:30.631Z"
+  "updatedAt": "2026-12-18T12:07:27.776Z"
 }
